@@ -10,6 +10,7 @@
 *.otf
 *.ttc
 *.tflite
+*.7z
 
 # Python & OS artifacts
 __pycache__/

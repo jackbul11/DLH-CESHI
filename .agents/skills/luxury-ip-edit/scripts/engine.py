@@ -28,7 +28,10 @@ FPS = 60
 UPPER_BOX = (70, 155, 940, 880, 28)
 LOWER_IP  = (295, 1085, 490, 500, 28)
 
-FONT_DISPLAY = r"D:\天翼云盘下载\ai\南西油墨宋.ttf"
+_PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
+FONT_DISPLAY = os.path.join(_PROJECT_ROOT, "南西油墨宋.ttf")
+if not os.path.exists(FONT_DISPLAY):
+    FONT_DISPLAY = r"D:\天翼云盘下载\ai\南西油墨宋.ttf"
 FONT_SUB     = r"C:\Windows\Fonts\STZHONGS.TTF"
 
 # ============================================================
